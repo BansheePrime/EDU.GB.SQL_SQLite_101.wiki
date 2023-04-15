@@ -1,1 +1,1 @@
-### A Relational Model of Data for Large Shared Data Banks by E. F. CODD, IBM Research Laboratory, June, 1970
+### A Relational Model of Data for Large Shared Data Banks by E. F. CODD, IBM Research Laboratory, June, 1970 <[link](https://www.seas.upenn.edu/~zives/03f/cis550/codd.pdf)>
