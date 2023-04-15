@@ -1,0 +1,2 @@
+"... the problems treated here are those of _data independence_ - the independence of application programs and terminal activities from growth in data types and changes in data representation-and certain kinds of _data inconsistency_ which are expected to become troublesome even in nondeductive systems."
+Volume 13 / Number 6 / June, 1970
